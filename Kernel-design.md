@@ -6,10 +6,6 @@ The kernel is loaded at 2 MiB and loads any additional modules and drivers in th
 
 It does not support PAE (Physical Address Extension) which means the max. supported memory size is 4 GiB.
 
-## Kernel modules
-
-At this point there is only one separate kernel module which operates in the first megabyte in v86 mode. At kernel start-up, it detects what the highest supported screen resolution is and then sets that resolution. It then exits and is never used again until the next time the computer boots.
-
 ## Supported start-up conditions
 
 Right now, the kernel does not support a lot of hardware. Because of this, it is very picky about its start-up conditions. 
