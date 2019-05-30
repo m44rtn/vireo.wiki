@@ -39,4 +39,4 @@ When FreeDOS is done installing, reboot and insert test_setup.iso (which you can
 You can now insert birdos.iso and test the thing out.
 
 ### Building the kernel
-run 'make kernel' in a terminal, it will build the kernel and automatically run the 'Bird OS' virtual machine.
+run 'make kernel' in a terminal, it will build the kernel.
