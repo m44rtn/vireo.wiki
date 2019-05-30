@@ -8,6 +8,8 @@ What you'll need to run the kernel without building it:
 
 What you'll need to build:
 
+* Xenops
+
 * MAKE
 
 * GCC
