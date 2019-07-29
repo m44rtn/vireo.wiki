@@ -1,3 +1,5 @@
+> Note: This is the wiki for Vireo I, which is an older unsupported version of the Vireo kernel. The statements in this wiki may not always be correct. **For up-to-date documentation, you may wish to read the Vireo refman in the root of the repository on the VireoII branch.**
+
 ## Memory
 
 The kernel uses physical memory management to allocate memory. Paging will be supported at some point in the future.
