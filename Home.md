@@ -1,6 +1,6 @@
 # Overview
 
-This is the wiki about the vireo kernel, which will be made public as open source at some point in the future.
+> This is the wiki page for Vireo I, which is an older unsupported version of the Vireo kernel. The statements in this wiki may not always be correct. **For up-to-date documentation, you may wish to read the Vireo refman in the root of the repository on the VireoII branch.**
 
 ## What is Vireo?
 
