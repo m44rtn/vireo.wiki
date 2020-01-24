@@ -1,23 +1,14 @@
 # Overview
 
-> Note: This is the wiki for Vireo I, which is an older unsupported version of the Vireo kernel. The statements in this wiki may not always be correct. **For up-to-date documentation, you may wish to read the Vireo refman in the root of the repository on the VireoII branch.**
+There are two versions of the Vireo Kernel: Vireo I and Vireo II. The first (Vireo I) is an older version, this version started out as a 16-bit kernel in 2014, which later became a horrible 32-bit version.
 
-## What is Vireo?
+Vireo I wasn't well designed or thought-through and I learned to program with it. The project had way to many goals which it could never reach. Vireo I was hopeless. Vireo I became a monster.
 
-Vireo is the kernel which powers the BirdOS project. BirdOS will be an open source operating system written from scratch in C and Assembly for learning purposes. It will have a GUI (which is called Bluebird), it will support the multitasking of apps and above all it should be fast (eventually).
+> Scientist speaks true. Chamberlain is to blame. (..) 
+> If only I had arrived in lab sooner. By time I got there, too late!
+>
+> -[SkekSil, The Dark Crystal: Age of Resistance](https://www.youtube.com/watch?v=uObXBVz0SWE)
 
-## Specifications 
+Though, Vireo I may be useful to someone.
 
-Although the kernel hasn't been released yet, here are some of the specifications...
-
-* While the kernel itself is only 50 KiB, the kernel itself needs 4 MiB of RAM to run by design. The default bootloader is GRUB, which needs 128 MiB to run. If you know a better loader (which is easy to use), please let me know!
-
-* An x86 CPU (Pentium P5+)
-
-* The kernel only runs with a BIOS (UEFI isn't supported yet)
-
-
-## Contact
-Website: [https://feathercode.github.io/BirdOS.html](https://feathercode.github.io/BirdOS.html)
-
-Email: [birdos.2015@gmail.com](mailto:birdos.2015@gmail.com)
+Vireo II, is much better in comparison. And I like it's goals better.
