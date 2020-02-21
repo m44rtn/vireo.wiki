@@ -11,4 +11,4 @@ Vireo I wasn't well designed or thought-through and I learned to program with it
 
 Though, Vireo I may be useful to someone.
 
-Vireo II, is much better in comparison. And I like it's goals better.
+Vireo II, is much better by comparison. And I like its goals better.
